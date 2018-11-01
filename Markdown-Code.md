@@ -8,4 +8,4 @@ to `#####`, producing the smallest emphasised text:
 
 ##### Heading
 
-which is in this case visually no different to emboldened text (but cannot be inserted into a paragraph as **bold text can, as seen here**; using the `#` creates a heading.
+which is in this case is visually no different to emboldened text (but cannot be inserted into a paragraph as **bold text can, as seen here**; using the `#` creates a heading.
